@@ -33,4 +33,4 @@ https://github.com/user-attachments/assets/9808606d-0250-4a74-989d-f2da41310c9a
 - Aktualnie: działający prototyp
 - Planowane wydanie: grudzień 2026
 
-**Kod źródłowy nieudostępniony** — projekt rozwijany komercyjnie.
+**Kod źródłowy nieudostępniony** (projekt rozwijany komercyjnie)
